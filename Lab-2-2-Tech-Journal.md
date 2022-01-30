@@ -1,0 +1,1 @@
+In this lab we used Wireshark and I learned a new command "arp -a" which displays the ARP table for an IP address.
