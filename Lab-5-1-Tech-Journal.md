@@ -1,0 +1,1 @@
+The single-step button allows you to examine each step in simulation mode. 
