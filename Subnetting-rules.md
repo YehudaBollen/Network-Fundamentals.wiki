@@ -1,7 +1,7 @@
 Subnetwork address = add the number of hosts to the previous one starting at 0
 
-Broadcast = same thing but subtract one each time
+Broadcast = the same thing but subtract one each time not starting with 0
 
-Lowest host address = add one to the subnetwork address
+Lowest host address = add one to the network address
 
-Highest host address = subtract two from the subnetwork address not starting with 0
+Highest host address = subtract one from the broadcast address
