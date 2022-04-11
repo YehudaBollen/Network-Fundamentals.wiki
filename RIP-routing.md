@@ -1,0 +1,1 @@
+In CLI on your router, enter into config mode and then enter in "router rip" and then "version 2". The enter in "network" followed by the networks connected to the route. 
